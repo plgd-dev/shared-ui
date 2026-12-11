@@ -36,7 +36,7 @@ jobs:
 
       - name: Install deps
         run: |
-          npm install
+          npm ci --ignore-scripts
           ./node_modules/.bin/playwright install --with-deps
 
       - name: Set up cache
@@ -48,11 +48,11 @@ jobs:
           path: tests/components.spec.ts-snapshots/
 
       - name: Initialize snapshots
-        if: ${{steps.cache.outputs.cache-hit == '' || inputs.update-snapshots == 'true'}}
+        if: ${{steps.cache.outputs.cache-hit == '' || inputs.update-snapshots == true}}
         run: ./node_modules/.bin/playwright test --update-snapshots --reporter html --workers=2
 
       - name: Test
-        if: ${{steps.cache.outputs.cache-hit != '' && inputs.update-snapshots != 'true'}}
+        if: ${{steps.cache.outputs.cache-hit != '' && inputs.update-snapshots != true}}
         run: ./node_modules/.bin/playwright test
 
       - name: Upload Playwright Report
