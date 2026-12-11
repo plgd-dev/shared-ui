@@ -37,7 +37,7 @@ jobs:
       - name: Install deps
         run: |
           npm install
-          npx playwright install --with-deps
+          ./node_modules/.bin/playwright install --with-deps
 
       - name: Set up cache
         id: cache
@@ -49,11 +49,11 @@ jobs:
 
       - name: Initialize snapshots
         if: ${{steps.cache.outputs.cache-hit == '' || inputs.update-snapshots == 'true'}}
-        run: npx playwright test --update-snapshots --reporter html --workers=2
+        run: ./node_modules/.bin/playwright test --update-snapshots --reporter html --workers=2
 
       - name: Test
         if: ${{steps.cache.outputs.cache-hit != '' && inputs.update-snapshots != 'true'}}
-        run: npx playwright test
+        run: ./node_modules/.bin/playwright test
 
       - name: Upload Playwright Report
         uses: actions/upload-artifact@v4
