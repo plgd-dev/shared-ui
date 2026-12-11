@@ -44,14 +44,15 @@ jobs:
         uses: actions/cache@v4
         with:
           key: cache/${{github.repository}}/${{github.ref}}
-          restore-keys: cache/${{github.repository}}/refs/heads/master
-          path: .test/**
+          restore-keys: cache/${{github.repository}}/refs/heads/main
+          path: tests/components.spec.ts-snapshots/
 
       - name: Initialize snapshots
-        if: ${{steps.cache.outputs.cache-hit != 'true' || inputs.update-snapshots == 'true'}}
-        run: npx playwright test --update-snapshots --reporter html
+        if: ${{steps.cache.outputs.cache-hit == '' || inputs.update-snapshots == 'true'}}
+        run: npx playwright test --update-snapshots --reporter html --workers=2
 
       - name: Test
+        if: ${{steps.cache.outputs.cache-hit != '' && inputs.update-snapshots != 'true'}}
         run: npx playwright test
 
       - name: Upload Playwright Report
