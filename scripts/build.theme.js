@@ -1,8 +1,8 @@
 const fs = require('fs-extra')
-const path = require('path')
+const path = require('node:path')
 const yargs = require('yargs')
-const { promisify } = require('util')
-const childProcess = require('child_process')
+const { promisify } = require('node:util')
+const childProcess = require('node:child_process')
 
 const exec = promisify(childProcess.exec)
 
