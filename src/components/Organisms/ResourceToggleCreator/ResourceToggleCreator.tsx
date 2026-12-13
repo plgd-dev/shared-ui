@@ -1,5 +1,5 @@
 import React, { FC, ReactNode, useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'motion/react'
 import isEmpty from 'lodash/isEmpty'
 import isFunction from 'lodash/isFunction'
 import { pick } from 'lodash'
@@ -368,7 +368,7 @@ const ResourceToggleCreator: FC<Props> = (props) => {
                                             if (isFunction(onUpdate)) {
                                                 onUpdate({
                                                     ...resourceData,
-                                                    content: jsonData,
+                                                    content: jsonData as ResourceContentType,
                                                 })
                                             }
                                         }}

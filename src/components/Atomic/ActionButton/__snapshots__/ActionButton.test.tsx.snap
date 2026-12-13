@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<ActionButton> render correctly - snapshot 1`] = `
 <DocumentFragment>
@@ -99,7 +99,7 @@ exports[`<ActionButton> render correctly - snapshot 1`] = `
     </div>
     <div
       class="emotion-2"
-      style="position: fixed; top: 0px; left: 0px;"
+      style="position: fixed; top: 0px; left: 0px; width: max-content;"
     >
       <div
         class="icon-Create emotion-3"

@@ -23,6 +23,12 @@ module.exports = function(api) {
 
   return {
     presets,
-    plugins
+    plugins,
+    env: {
+      test: {
+        // ESM-only dependencies transformed by jest (e.g. pkijs) use static class blocks
+        plugins: ["@babel/plugin-transform-class-static-block"]
+      }
+    }
   }
 }

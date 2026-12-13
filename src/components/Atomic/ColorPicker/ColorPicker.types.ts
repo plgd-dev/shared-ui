@@ -10,7 +10,7 @@ export type Props = {
     menuProps?: {
         placement?: Placement
     }
-    onToggle?: (isOpen: boolean, event: SyntheticEvent<any>) => void
+    onToggle?: (isOpen: boolean, event?: SyntheticEvent<any>) => void
     onColorChange?: (color: string) => void
     portalTarget?: ReactNode | Element | null
 }

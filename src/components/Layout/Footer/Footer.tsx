@@ -1,5 +1,5 @@
 import { FC, memo, useMemo } from 'react'
-import { motion } from 'framer-motion'
+import { motion } from 'motion/react'
 import isFunction from 'lodash/isFunction'
 
 import { Props, defaultProps } from './Footer.types'

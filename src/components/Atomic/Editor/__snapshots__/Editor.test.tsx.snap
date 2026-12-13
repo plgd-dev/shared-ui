@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<ConditionalWrapper> render correctly - snapshot 1`] = `
 <DocumentFragment>
@@ -86,7 +86,9 @@ exports[`<ConditionalWrapper> render correctly - snapshot 1`] = `
             <textarea
               aria-autocomplete="both"
               aria-haspopup="false"
+              aria-label="Cursor at row 1"
               autocapitalize="off"
+              autocomplete="off"
               autocorrect="off"
               class="ace_text-input"
               role="textbox"
@@ -171,6 +173,13 @@ exports[`<ConditionalWrapper> render correctly - snapshot 1`] = `
                 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
               </div>
             </div>
+            <div
+              class="ace_tooltip ace_gutter-tooltip"
+              id="gt1"
+              role="tooltip"
+              style="display: none; white-space: pre-wrap; pointer-events: auto;"
+              tabindex="-1"
+            />
           </div>
         </div>
         <div

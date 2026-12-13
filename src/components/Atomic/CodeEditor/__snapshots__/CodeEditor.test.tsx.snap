@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<CodeEditor> renders without crashing 1`] = `
 <DocumentFragment>
@@ -109,7 +109,7 @@ exports[`<CodeEditor> renders without crashing 1`] = `
       class="cm-theme emotion-1"
     >
       <div
-        class="cm-editor ͼ1 ͼ2 ͼ4 ͼ1n ͼ16"
+        class="cm-editor ͼ1 ͼ2 ͼ4 ͼ1m ͼ16 ͼ17"
       >
         <div
           aria-live="polite"
@@ -121,7 +121,7 @@ exports[`<CodeEditor> renders without crashing 1`] = `
         >
           <div
             aria-hidden="true"
-            class="cm-gutters"
+            class="cm-gutters cm-gutters-before"
             style="min-height: 14px; position: sticky;"
           >
             <div
@@ -142,7 +142,6 @@ exports[`<CodeEditor> renders without crashing 1`] = `
             </div>
           </div>
           <div
-            aria-autocomplete="list"
             aria-multiline="true"
             autocapitalize="off"
             autocorrect="off"
@@ -153,9 +152,10 @@ exports[`<CodeEditor> renders without crashing 1`] = `
             spellcheck="false"
             style="tab-size: 4;"
             translate="no"
+            writingsuggestions="false"
           >
             <div
-              class="cm-activeLine cm-line"
+              class="cm-line cm-activeLine"
             >
               <br />
             </div>

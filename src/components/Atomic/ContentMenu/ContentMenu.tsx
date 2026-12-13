@@ -1,5 +1,5 @@
 import React, { cloneElement, FC, ReactElement, useEffect, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'motion/react'
 import isFunction from 'lodash/isFunction'
 
 import * as styles from './ContentMenu.styles'

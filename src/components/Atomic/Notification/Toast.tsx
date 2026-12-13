@@ -1,5 +1,4 @@
-import { toast as toastify } from 'react-toastify'
-import { TypeOptions } from 'react-toastify/dist/types'
+import { toast as toastify, TypeOptions } from 'react-toastify'
 import classNames from 'classnames'
 import pick from 'lodash/pick'
 

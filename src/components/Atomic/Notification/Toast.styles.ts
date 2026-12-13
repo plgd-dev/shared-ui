@@ -2,7 +2,7 @@ import { css } from '@emotion/react'
 import { css as cssRaw } from '@emotion/css'
 import { colors } from '../_utils/colors'
 import { toastTypes } from './constants'
-import { TypeOptions } from 'react-toastify/dist/types'
+import { TypeOptions } from 'react-toastify'
 import { fontPrimary } from '../_utils/commonStyles'
 import { getTheme, ThemeType } from '../_theme'
 

@@ -1,4 +1,4 @@
-const esModules = ['react-merge-refs', 'swiper', 'units-converter'].join('|')
+const esModules = ['react-merge-refs', 'swiper', 'units-converter', 'pkijs', 'asn1js', 'bytestreamjs', '@noble', '@peculiar', 'uuid'].join('|')
 
 module.exports = {
     preset: 'ts-jest',

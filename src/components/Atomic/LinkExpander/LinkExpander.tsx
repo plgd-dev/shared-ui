@@ -1,5 +1,5 @@
 import React, { FC } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'motion/react'
 
 import Link from '../Link'
 import * as styles from './LinkExpander.styles'

@@ -1,5 +1,5 @@
 import { FC } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence } from 'motion/react'
 
 import { Props } from './BottomPanel.types'
 import * as styles from './BottomPanel.styles'

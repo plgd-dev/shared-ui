@@ -4,7 +4,7 @@ import { useIntl } from 'react-intl'
 import isFunction from 'lodash/isFunction'
 import { validate as isValidUUID } from 'uuid'
 import isEmpty from 'lodash/isEmpty'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence } from 'motion/react'
 
 import Modal, { ModalFooter } from '../../../../../components/Atomic/Modal'
 import Button from '../../../../../components/Atomic/Button'

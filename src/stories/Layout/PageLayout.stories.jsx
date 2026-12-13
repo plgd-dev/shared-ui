@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react'
 import { useTheme } from '@emotion/react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'motion/react'
 
 import Layout from '../../components/Layout'
 import LeftPanel from '../../components/Layout/LeftPanel'

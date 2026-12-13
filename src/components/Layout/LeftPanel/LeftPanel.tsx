@@ -1,7 +1,7 @@
 import React, { cloneElement, FC, ReactElement, SyntheticEvent, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useFloating, shift, offset } from '@floating-ui/react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence } from 'motion/react'
 import isFunction from 'lodash/isFunction'
 
 import { Props, MenuItem, LeftPanelSubItemsType, LeftPanelItemType, SubMenuItem, defaultProps, MenuGroup } from './LeftPanel.types'

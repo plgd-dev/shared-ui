@@ -1,5 +1,5 @@
 import { FC, useCallback, useEffect, useRef, useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence } from 'motion/react'
 import { useNotificationCenter } from 'react-toastify/addons/use-notification-center'
 import isFunction from 'lodash/isFunction'
 

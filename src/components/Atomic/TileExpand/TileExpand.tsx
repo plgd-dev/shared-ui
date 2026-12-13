@@ -1,5 +1,5 @@
 import React, { forwardRef, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'motion/react'
 
 import { Information, Props, defaultProps } from './TileExpand.types'
 import * as styles from './TileExpand.styles'

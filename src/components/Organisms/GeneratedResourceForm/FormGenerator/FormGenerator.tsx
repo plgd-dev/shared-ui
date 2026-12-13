@@ -5,7 +5,7 @@ import get from 'lodash/get'
 import isObject from 'lodash/isObject'
 import isFunction from 'lodash/isFunction'
 import set from 'lodash/set'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'motion/react'
 
 import { PropertiesType, Property } from '../GeneratedResourceForm.types'
 import FormInput from '../../../Atomic/FormInput'

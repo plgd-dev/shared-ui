@@ -1,5 +1,5 @@
 import { FC, useCallback } from 'react'
-import { motion, PanInfo, useMotionValue } from 'framer-motion'
+import { motion, PanInfo, useMotionValue } from 'motion/react'
 import isFunction from 'lodash/isFunction'
 
 import { Props } from './Logo.types'

@@ -1,5 +1,4 @@
-import { FieldValues } from 'react-hook-form/dist/types'
-import { useForm as useFormLib } from 'react-hook-form'
+import { FieldValues, useForm as useFormLib } from 'react-hook-form'
 import { useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import isFunction from 'lodash/isFunction'
 import cloneDeep from 'lodash/cloneDeep'

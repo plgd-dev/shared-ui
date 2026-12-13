@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<ConditionalWrapper> render correctly - snapshot 1`] = `
 <DocumentFragment>
@@ -47,8 +47,9 @@ exports[`<ConditionalWrapper> render correctly - snapshot 1`] = `
         tabindex="0"
       >
         <input
+          aria-label="file upload"
           multiple=""
-          style="display: none;"
+          style="border: 0px; display: block; height: 0px; margin: 0px; max-width: 0; opacity: 0; overflow: hidden; padding: 0px; width: 0px;"
           tabindex="-1"
           type="file"
         />

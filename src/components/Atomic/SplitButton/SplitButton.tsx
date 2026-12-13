@@ -5,7 +5,7 @@ import * as styles from './SplitButton.styles'
 import Icon, { convertSize, IconArrowDown } from '../Icon'
 import { offset, shift, useFloating } from '@floating-ui/react'
 import isFunction from 'lodash/isFunction'
-import { motion } from 'framer-motion'
+import { motion } from 'motion/react'
 
 const SplitButton: FC<Props> = (props) => {
     const { defaultOpen, children, variant, className, menuProps, items, disabled, loading, onClick, dataTestId, dataTestIdDropdown, ...rest } = {
@@ -106,7 +106,7 @@ const SplitButton: FC<Props> = (props) => {
                                             key={item.id || item.label}
                                             onClick={(e) => {
                                                 open && setOpen(false)
-                                                isFunction(item.onClick) && item.onClick(e)
+                                                isFunction(item.onClick) && item.onClick(e as unknown as MouseEvent)
                                             }}
                                         >
                                             {getIcon(item)}
