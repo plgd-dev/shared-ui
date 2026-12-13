@@ -27,12 +27,12 @@ jobs:
     timeout-minutes: 45
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '20.x'
+          node-version: '24.x'
 
       - name: Install deps
         run: |
@@ -41,7 +41,7 @@ jobs:
 
       - name: Set up cache
         id: cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           key: cache/${{github.repository}}/${{github.ref}}
           restore-keys: cache/${{github.repository}}/refs/heads/main
@@ -56,7 +56,7 @@ jobs:
         run: ./node_modules/.bin/playwright test
 
       - name: Upload Playwright Report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: playwright-report
