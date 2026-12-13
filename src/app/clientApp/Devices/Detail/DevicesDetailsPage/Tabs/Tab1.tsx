@@ -58,7 +58,9 @@ const Tab1: FC<Props> = (props) => {
                     }}
                     justifyContent={justifyContent.END}
                 >
-                    {data?.types.map((t, key) => <Tag key={key}>{t}</Tag>)}
+                    {data?.types.map((t, key) => (
+                        <Tag key={key}>{t}</Tag>
+                    ))}
                 </TagGroup>
             ) : (
                 <div>-</div>
@@ -100,7 +102,9 @@ const Tab1: FC<Props> = (props) => {
                     }}
                     justifyContent={justifyContent.END}
                 >
-                    {data?.endpoints?.map?.((endpoint: string) => <Tag key={endpoint}>{endpoint}</Tag>)}
+                    {data?.endpoints?.map?.((endpoint: string) => (
+                        <Tag key={endpoint}>{endpoint}</Tag>
+                    ))}
                 </TagGroup>
             ) : (
                 <div>-</div>
