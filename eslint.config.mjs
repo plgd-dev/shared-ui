@@ -3,7 +3,7 @@
 // Port of the former .eslintrc.js (itself derived from eslint-config-react-app,
 // https://github.com/facebook/create-react-app/tree/main/packages/eslint-config-react-app).
 // We only use "warn" level for most potential problems; `--max-warnings 0` in the lint
-// script still makes them fail CI.
+// scripts still makes `npm run lint` fail on them.
 import { createRequire } from 'node:module'
 
 import globals from 'globals'
