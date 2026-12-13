@@ -253,9 +253,11 @@ const LeftPanel: FC<Props> = (props) => {
         }
     }, [collapsed, menu, props.activeId])
 
+    const collapsePortalTarget = domReady && headerIconCollapsePortalTargetId ? document.getElementById(headerIconCollapsePortalTargetId) : null
+
     return (
         <div className={className} css={[styles.leftPanel, collapsed && styles.collapsed]} id={id}>
-            {domReady &&
+            {collapsePortalTarget &&
                 createPortal(
                     <a
                         css={styles.collapseToggle}
@@ -267,7 +269,7 @@ const LeftPanel: FC<Props> = (props) => {
                     >
                         <IconCollapse {...convertSize(24)} />
                     </a>,
-                    document.getElementById(headerIconCollapsePortalTargetId!) as Element
+                    collapsePortalTarget
                 )}
             {logo && <div css={[styles.logo, collapsed && styles.logoCollapsed]}>{logo}</div>}
             <div css={[styles.menu, collapsed && styles.menuCollapsed]}>

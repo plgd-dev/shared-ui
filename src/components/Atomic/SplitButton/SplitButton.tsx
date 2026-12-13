@@ -106,7 +106,7 @@ const SplitButton: FC<Props> = (props) => {
                                             key={item.id || item.label}
                                             onClick={(e) => {
                                                 open && setOpen(false)
-                                                isFunction(item.onClick) && item.onClick(e as unknown as MouseEvent)
+                                                isFunction(item.onClick) && item.onClick(e)
                                             }}
                                         >
                                             {getIcon(item)}

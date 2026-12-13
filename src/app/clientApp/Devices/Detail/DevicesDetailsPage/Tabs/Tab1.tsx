@@ -58,8 +58,8 @@ const Tab1: FC<Props> = (props) => {
                     }}
                     justifyContent={justifyContent.END}
                 >
-                    {data?.types.map((t, key) => (
-                        <Tag key={key}>{t}</Tag>
+                    {data?.types.map((t) => (
+                        <Tag key={t}>{t}</Tag>
                     ))}
                 </TagGroup>
             ) : (
