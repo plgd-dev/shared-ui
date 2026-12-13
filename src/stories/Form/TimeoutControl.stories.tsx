@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import TimeoutControl from '../../components/Atomic/TimeoutControl'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Form/TimeoutControl',

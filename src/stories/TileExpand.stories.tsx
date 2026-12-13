@@ -3,7 +3,7 @@ import TileExpand from '../components/Atomic/TileExpand/TileExpand'
 import StatusTag from '../components/Atomic/StatusTag'
 import Row from '../components/Atomic/Grid/Row'
 import Column from '../components/Atomic/Grid/Column'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Example/TileExpand',

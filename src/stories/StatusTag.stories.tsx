@@ -1,6 +1,6 @@
 import React from 'react'
 import StatusTag from '../components/Atomic/StatusTag'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Example/StatusTag',

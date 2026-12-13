@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import Tabs, { TabItem } from '../components/Atomic/Tabs/Tabs'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Example/Tabs',

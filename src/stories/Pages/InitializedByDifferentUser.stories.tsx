@@ -1,6 +1,6 @@
 import React from 'react'
 import InitializedByDifferentUser from '../../components/Organisms/InitializedByDifferentUser'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Pages/InitializedByDifferentUser',

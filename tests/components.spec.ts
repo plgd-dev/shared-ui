@@ -94,13 +94,11 @@ const components = [
 ]
 
 const testMethod = async (page: Page, group: string, name: string, view: string) => {
-    await page.goto(`http://localhost:6006/?path=/story/${group}-${name.toLowerCase()}--${view}`)
+    // `full=1` opens the story in Storybook's fullscreen mode (the manager UI no longer
+    // exposes the fullscreen item in a "Shortcuts" menu since Storybook 9)
+    await page.goto(`http://localhost:6006/?path=/story/${group}-${name.toLowerCase()}--${view}&full=1`)
 
     await page.waitForSelector('#preview-loader', { state: 'detached', timeout: 90000 })
-
-    // use fullscreen mode for storybook
-    await page.click("button[aria-label='Shortcuts']")
-    await page.click('a#list-item-F')
 
     // close Storybook notification on bottom left side
     const button = await page.$('a[href="/?path=/settings/whats-new"] button')

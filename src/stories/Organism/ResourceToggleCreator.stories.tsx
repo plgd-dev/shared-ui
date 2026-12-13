@@ -1,5 +1,5 @@
 import React from 'react'
-import { Meta, StoryObj } from '@storybook/react'
+import { Meta, StoryObj } from '@storybook/react-webpack5'
 import ResourceToggleCreator from '../../components/Organisms/ResourceToggleCreator'
 import ResourceToggleCreatorSnip from '../../components/Organisms/ResourceToggleCreator/ResourceToggleCreator.snip'
 

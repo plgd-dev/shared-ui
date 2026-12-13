@@ -1,6 +1,6 @@
 import React, { useCallback, useState } from 'react'
 import cloneDeep from 'lodash/cloneDeep'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 import CaPool from '../../components/Organisms/CaPool'
 
 export default {

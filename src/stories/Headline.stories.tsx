@@ -1,6 +1,6 @@
 import React from 'react'
 import Headline from '../components/Atomic/Headline'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Example/Headline',

@@ -1,5 +1,5 @@
 import React from 'react'
-import { Meta, StoryObj } from '@storybook/react'
+import { Meta, StoryObj } from '@storybook/react-webpack5'
 import BottomPanel from '../../components/Layout/BottomPanel/BottomPanel'
 import Button from '../../components/Atomic/Button'
 

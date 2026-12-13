@@ -1,7 +1,7 @@
 import React from 'react'
 import { Icon, IconsRaw } from '../../components/Atomic/Icon'
 import '../global.css'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Assets/Icon',

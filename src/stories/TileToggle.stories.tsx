@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import TileToggle from '../components/Atomic/TileToggle'
 import TileToggleRow from '../components/Atomic/TileToggle/TileToggleRow'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Example/TileToggle',
