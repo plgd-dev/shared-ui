@@ -43,8 +43,12 @@ jobs:
         id: cache
         uses: actions/cache@v6
         with:
-          key: cache/${{github.repository}}/${{github.ref}}
-          restore-keys: cache/${{github.repository}}/refs/heads/main
+          # A per-run key saves the snapshots after every run, so updated snapshots are kept;
+          # restore the latest ones of this ref, or of main for a new ref.
+          key: cache/${{github.repository}}/${{github.ref}}/${{github.run_id}}
+          restore-keys: |
+            cache/${{github.repository}}/${{github.ref}}/
+            cache/${{github.repository}}/refs/heads/main
           path: tests/components.spec.ts-snapshots/
 
       - name: Initialize snapshots
