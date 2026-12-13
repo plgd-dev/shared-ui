@@ -1,6 +1,9 @@
 import React from 'react'
 import { DatePickerProps } from 'react-datepicker'
 
+// DatePickerProps is a union (single / range / multiple selection), omit `onChange` from each member
+type DistributiveOmit<T, K extends PropertyKey> = T extends any ? Omit<T, K> : never
+
 export type Props = {
     bottomButtons?: boolean
     className?: string
@@ -15,7 +18,7 @@ export type Props = {
     locale?: string
     onChange?: (date: Date | null, event?: React.MouseEvent<HTMLElement> | React.KeyboardEvent<HTMLElement>) => void
     value?: Date | null
-} & DatePickerProps
+} & DistributiveOmit<DatePickerProps, 'onChange'>
 
 export const defaultProps: Partial<Props> = {
     locale: 'en-GB',
