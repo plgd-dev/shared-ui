@@ -23,12 +23,10 @@ jobs:
         with:
           node-version: '24.x'
 
-      - name: Install dependencies
-        run: npm ci --ignore-scripts
-
       - uses: bitovi/github-actions-storybook-to-github-pages@ddd9d35f670cceedd2bfc444be681001b0709730 # v1.0.4
         with:
           path: storybook-static
           checkout: false
+          install_command: npm ci --ignore-scripts
         env:
           GH_TOKEN: ${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}

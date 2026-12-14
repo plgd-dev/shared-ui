@@ -1,4 +1,4 @@
-import { toast as toastify, TypeOptions } from 'react-toastify'
+import { Id, toast as toastify, TypeOptions, UpdateOptions } from 'react-toastify'
 import classNames from 'classnames'
 import pick from 'lodash/pick'
 
@@ -55,6 +55,8 @@ const ToastComponent = (props: any) => {
         </div>
     )
 }
+
+const update = <T = unknown,>(id: Id, options: UpdateOptions<T> = {}) => toastify.update<T>(id, { containerId: DEFAULT_CONTAINER_ID, ...options })
 
 const toast = {
     toast: (message: MessageType, type: TypeOptions, settings?: ToastSettings) =>
@@ -124,9 +126,10 @@ const toast = {
         } as ToastSettings),
     clearWaitingQueue: toastify.clearWaitingQueue,
     dismiss: toastify.dismiss,
-    done: toastify.done,
+    // Toasts live in DEFAULT_CONTAINER_ID, so look them up there unless the caller names a container.
+    done: (id: Id) => update(id, { progress: 1 }),
     isActive: toastify.isActive,
-    update: toastify.update,
+    update,
 }
 
 export default toast

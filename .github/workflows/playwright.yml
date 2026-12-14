@@ -39,12 +39,11 @@ jobs:
           npm ci --ignore-scripts
           ./node_modules/.bin/playwright install --with-deps
 
-      - name: Set up cache
+      - name: Restore snapshots
         id: cache
-        uses: actions/cache@v6
+        uses: actions/cache/restore@v6
         with:
-          # A per-run key saves the snapshots after every run, so updated snapshots are kept;
-          # restore the latest ones of this ref, or of main for a new ref.
+          # Restore the latest snapshots of this ref, or of main for a new ref.
           # Bump the version when the stored snapshots become invalid (v2: swipers start on their first slide).
           key: cache/v2/${{github.repository}}/${{github.ref}}/${{github.run_id}}
           restore-keys: |
@@ -53,8 +52,17 @@ jobs:
           path: tests/components.spec.ts-snapshots/
 
       - name: Initialize snapshots
+        id: initialize
         if: ${{steps.cache.outputs.cache-hit == '' || inputs.update-snapshots == true}}
         run: ./node_modules/.bin/playwright test --update-snapshots --reporter html --workers=2
+
+      # Save only new or updated snapshots, so an ordinary test run never republishes older ones.
+      - name: Save snapshots
+        if: ${{steps.initialize.outcome == 'success'}}
+        uses: actions/cache/save@v6
+        with:
+          key: cache/v2/${{github.repository}}/${{github.ref}}/${{github.run_id}}
+          path: tests/components.spec.ts-snapshots/
 
       - name: Test
         if: ${{steps.cache.outputs.cache-hit != '' && inputs.update-snapshots != true}}

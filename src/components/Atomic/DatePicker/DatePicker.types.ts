@@ -1,8 +1,9 @@
 import React from 'react'
 import { DatePickerProps } from 'react-datepicker'
 
-// DatePickerProps is a union (single / range / multiple selection), omit `onChange` from each member
-type DistributiveOmit<T, K extends PropertyKey> = T extends any ? Omit<T, K> : never
+// DatePickerProps is a union (single / range / multiple selection). The wrapper keeps one selected date
+// and calls a single-date `onChange`, so accept only the single selection member.
+type SingleDatePickerProps = Extract<DatePickerProps, { selectsRange?: false; selectsMultiple?: false }>
 
 export type Props = {
     bottomButtons?: boolean
@@ -18,7 +19,7 @@ export type Props = {
     locale?: string
     onChange?: (date: Date | null, event?: React.MouseEvent<HTMLElement> | React.KeyboardEvent<HTMLElement>) => void
     value?: Date | null
-} & DistributiveOmit<DatePickerProps, 'onChange'>
+} & Omit<SingleDatePickerProps, 'onChange'>
 
 export const defaultProps: Partial<Props> = {
     locale: 'en-GB',
