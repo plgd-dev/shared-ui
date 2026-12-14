@@ -125,7 +125,8 @@ const toast = {
             ...settings,
         } as ToastSettings),
     clearWaitingQueue: toastify.clearWaitingQueue,
-    dismiss: toastify.dismiss,
+    // react-toastify does not export the type of the dismiss parameters, so declare it here.
+    dismiss: (params?: Id | { id?: Id; containerId: Id }) => (typeof params === 'object' ? toastify.dismiss(params) : toastify.dismiss(params)),
     // Toasts live in DEFAULT_CONTAINER_ID, so look them up there unless the caller names a container.
     done: (id: Id) => update(id, { progress: 1 }),
     isActive: toastify.isActive,
