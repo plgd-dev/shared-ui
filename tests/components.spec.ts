@@ -108,6 +108,24 @@ const testMethod = async (page: Page, group: string, name: string, view: string)
 
     // secure interval for animations
     await page.waitForTimeout(5000)
+
+    // Swipers autoplay: stop them on their first slide, so the screenshot does not depend on timing.
+    const preview = page.frames().find((frame) => frame.url().includes('iframe.html'))
+    await preview?.evaluate(() => {
+        document.querySelectorAll('.swiper').forEach((element) => {
+            const swiper = (element as HTMLElement & { swiper?: any }).swiper
+            if (!swiper) {
+                return
+            }
+            swiper.autoplay?.stop()
+            if (swiper.params?.loop) {
+                swiper.slideToLoop(0, 0)
+            } else {
+                swiper.slideTo(0, 0)
+            }
+        })
+    })
+    await page.waitForTimeout(500)
     await page.locator('#storybook-preview-iframe').focus()
 
     await expect(page).toHaveScreenshot({ fullPage: true, omitBackground: true })
