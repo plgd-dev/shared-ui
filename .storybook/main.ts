@@ -1,6 +1,10 @@
+// This file has been automatically migrated to valid ESM format by Storybook.
+import { createRequire } from "node:module";
 import type { StorybookConfig } from '@storybook/react-webpack5'
 
 import { join, dirname } from 'path'
+
+const require = createRequire(import.meta.url);
 
 /**
  * This function is used to resolve the absolute path of a package.
@@ -11,34 +15,41 @@ function getAbsolutePath(value: string): any {
 }
 const config: StorybookConfig = {
     stories: ['../src/**/*.mdx', '../src/**/*.stories.@(js|jsx|mjs|ts|tsx)'],
+
     addons: [
         getAbsolutePath('@storybook/addon-webpack5-compiler-swc'),
         getAbsolutePath('@storybook/addon-links'),
-        getAbsolutePath('@storybook/addon-essentials'),
         getAbsolutePath('@chromatic-com/storybook'),
-        getAbsolutePath('@storybook/addon-interactions'),
         getAbsolutePath('@storybook/addon-themes'),
+        getAbsolutePath("@storybook/addon-docs")
     ],
+
     framework: {
         name: getAbsolutePath('@storybook/react-webpack5'),
         options: {},
     },
+
     babel: async (options:any) => {
         options.plugins.push('babel-plugin-inline-react-svg')
         return options;
     },
-    swc: () => ({
+
+    // keep the default SWC config of the framework (parser settings for .jsx/.tsx) and only
+    // switch React to the automatic runtime
+    swc: (config: any) => ({
+        ...config,
         jsc: {
+            ...config?.jsc,
             transform: {
+                ...config?.jsc?.transform,
                 react: {
+                    ...config?.jsc?.transform?.react,
                     runtime: 'automatic',
                 },
             },
         },
     }),
-    staticDirs: ['../public'],
-    docs: {
-        autodocs: false,
-    },
+
+    staticDirs: ['../public']
 }
 export default config

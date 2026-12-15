@@ -7,7 +7,7 @@ import Checkbox from '../../components/Atomic/Checkbox'
 import Button from '../../components/Atomic/Button'
 import SignInForm from '../../components/Templates/SignInForm'
 import '../global.css'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Keycloak/SignInForm',

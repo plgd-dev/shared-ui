@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { motion } from 'motion/react'
 import { useIntl } from 'react-intl'
 
 import { Props } from './InnerToast.types'

@@ -4,7 +4,7 @@ import FormGroup from '../../components/Atomic/FormGroup'
 import FormLabel from '../../components/Atomic/FormLabel'
 import FormInput from '../../components/Atomic/FormInput'
 import Button from '../../components/Atomic/Button'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Keycloak/Popup',

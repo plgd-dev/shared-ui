@@ -10,8 +10,9 @@ import { context, trace } from '@opentelemetry/api'
 let webTracer = undefined
 
 const init = (appName = '') => {
-    const provider = new WebTracerProvider()
-    provider.addSpanProcessor(new SimpleSpanProcessor(new ConsoleSpanExporter()))
+    const provider = new WebTracerProvider({
+        spanProcessors: [new SimpleSpanProcessor(new ConsoleSpanExporter())],
+    })
     provider.register({
         contextManager: new ZoneContextManager(),
         propagator: new W3CTraceContextPropagator(),

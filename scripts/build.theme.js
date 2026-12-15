@@ -1,8 +1,8 @@
 const fs = require('fs-extra')
-const path = require('path')
+const path = require('node:path')
 const yargs = require('yargs')
-const { promisify } = require('util')
-const childProcess = require('child_process')
+const { promisify } = require('node:util')
+const childProcess = require('node:child_process')
 
 const exec = promisify(childProcess.exec)
 
@@ -24,8 +24,8 @@ async function run(argv) {
         cwd,
     })
 
-    if (stderr) {
-        throw new Error(`'${commandThemeBabel}' failed with \n${stderr}`)
+    if (stderr && verbose) {
+        console.warn(stderr)
     }
 
     if (verbose && stdout) {
@@ -34,13 +34,13 @@ async function run(argv) {
 
     // build theme color
     const commandThemeUtils = `npx babel ./src/components/Atomic/_utils/ -d build/lib/_utils ${extensions}`
-    const { stderrUtils, stdoutUtils } = await exec(commandThemeUtils, {
+    const { stderr: stderrUtils, stdout: stdoutUtils } = await exec(commandThemeUtils, {
         env: { ...process.env, ...env },
         cwd,
     })
 
-    if (stderrUtils) {
-        throw new Error(`'${commandThemeUtils}' failed with \n${stderrUtils}`)
+    if (stderrUtils && verbose) {
+        console.warn(stderrUtils)
     }
 
     if (verbose && stdoutUtils) {

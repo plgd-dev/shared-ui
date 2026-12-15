@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<SimpleStripTable> render correctly - snapshot 1`] = `
 <DocumentFragment>
@@ -467,9 +467,7 @@ exports[`<SimpleStripTable> render correctly - snapshot 1`] = `
           tabindex="1"
           type="submit"
         >
-          <div
-            style="transform: none;"
-          >
+          <div>
             <svg
               fill="none"
               height="16"
@@ -502,9 +500,7 @@ exports[`<SimpleStripTable> render correctly - snapshot 1`] = `
           tabindex="1"
           type="submit"
         >
-          <div
-            style="transform: none;"
-          >
+          <div>
             <svg
               fill="none"
               height="16"
@@ -539,9 +535,7 @@ exports[`<SimpleStripTable> render correctly - snapshot 1`] = `
           tabindex="1"
           type="submit"
         >
-          <div
-            style="transform: none;"
-          >
+          <div>
             <svg
               fill="none"
               height="16"
@@ -576,9 +570,7 @@ exports[`<SimpleStripTable> render correctly - snapshot 1`] = `
           tabindex="1"
           type="submit"
         >
-          <div
-            style="transform: none;"
-          >
+          <div>
             <svg
               fill="none"
               height="16"
@@ -627,9 +619,7 @@ exports[`<SimpleStripTable> render correctly - snapshot 1`] = `
           tabindex="1"
           type="submit"
         >
-          <div
-            style="transform: none;"
-          >
+          <div>
             <svg
               fill="none"
               height="16"
@@ -678,9 +668,7 @@ exports[`<SimpleStripTable> render correctly - snapshot 1`] = `
           tabindex="1"
           type="submit"
         >
-          <div
-            style="transform: none;"
-          >
+          <div>
             <svg
               fill="none"
               height="16"
@@ -730,9 +718,7 @@ exports[`<SimpleStripTable> render correctly - snapshot 1`] = `
           tabindex="1"
           type="submit"
         >
-          <div
-            style="transform: none;"
-          >
+          <div>
             <svg
               fill="none"
               height="16"
@@ -782,9 +768,7 @@ exports[`<SimpleStripTable> render correctly - snapshot 1`] = `
           tabindex="1"
           type="submit"
         >
-          <div
-            style="transform: none;"
-          >
+          <div>
             <svg
               fill="none"
               height="16"

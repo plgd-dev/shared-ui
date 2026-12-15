@@ -49,10 +49,12 @@ export const select = (theme: ThemeType, size: FormSelectSizeType, disabled?: bo
         }
 
         &.select__control--menu-is-open {
-            ${!disabled &&
-            css`
-                border: 1px solid ${getThemeColor(theme, `FormSelect.menu.open.borderColor`)};
-            `}
+            ${
+                !disabled &&
+                css`
+                    border: 1px solid ${getThemeColor(theme, `FormSelect.menu.open.borderColor`)};
+                `
+            }
         }
 
         &.select__control--is-focused {

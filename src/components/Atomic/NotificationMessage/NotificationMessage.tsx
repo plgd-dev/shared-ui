@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'motion/react'
 import { FC, useEffect } from 'react'
 import { Props, defaultProps } from './NotificationMessage.types'
 import * as styles from './NotificationMessage.styles'

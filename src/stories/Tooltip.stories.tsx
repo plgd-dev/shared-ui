@@ -1,7 +1,7 @@
 import React from 'react'
 import Tooltip, { FloatingDelayGroup } from '../components/Atomic/Tooltip'
 import { convertSize, IconTrash } from '../components/Atomic/Icon'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Example/Tooltip',

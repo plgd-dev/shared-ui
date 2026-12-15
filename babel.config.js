@@ -1,4 +1,4 @@
-module.exports = function(api) {
+module.exports = function babelConfig(api) {
   api.cache(true)
   api.assertVersion("^7.19.3")
 
@@ -23,6 +23,12 @@ module.exports = function(api) {
 
   return {
     presets,
-    plugins
+    plugins,
+    env: {
+      test: {
+        // ESM-only dependencies transformed by jest (e.g. pkijs) use static class blocks
+        plugins: ["@babel/plugin-transform-class-static-block"]
+      }
+    }
   }
 }

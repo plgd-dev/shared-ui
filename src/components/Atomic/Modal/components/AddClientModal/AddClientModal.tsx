@@ -54,7 +54,9 @@ const AddClientModal: FC<Props> = (props) => {
                         <CopyElement textToCopy={JSON.stringify(dataForCopy)} />
                     </div>
                     <div css={[styles.getCodeBox, styles.codeBoxWithLines]}>
-                        {deviceInformation?.map((info: DeviceInformationLineType, key) => <DeviceInformationLine key={key} {...info} />)}
+                        {deviceInformation?.map((info: DeviceInformationLineType) => (
+                            <DeviceInformationLine key={info.attribute} {...info} />
+                        ))}
                     </div>
                 </div>
             )

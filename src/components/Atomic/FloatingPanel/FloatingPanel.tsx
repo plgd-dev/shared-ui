@@ -1,6 +1,6 @@
 import { cloneElement, FC, useEffect, useRef, useState } from 'react'
 import { offset, shift, useFloating } from '@floating-ui/react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence } from 'motion/react'
 import { FloatingPortal } from '@floating-ui/react-dom-interactions'
 
 import { Props } from './FloatingPanel.types'

@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<LinkExpander> renders without crashing 1`] = `
 <DocumentFragment>
@@ -21,7 +21,7 @@ exports[`<LinkExpander> renders without crashing 1`] = `
 
 <div>
     <div
-      style="opacity: 0;"
+      style="opacity: 0.001;"
     >
       <a
         class="emotion-0"

@@ -38,7 +38,7 @@ const Dropzone: FC<Props> = (props) => {
                             reject('file reading has failed')
                         }
                         reader.onload = () => {
-                            isFunction(onFileDrop) && onFileDrop(reader.result)
+                            isFunction(onFileDrop) && typeof reader.result === 'string' && onFileDrop(reader.result)
                             resolve(reader.result)
                         }
 

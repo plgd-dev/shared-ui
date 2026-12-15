@@ -27,7 +27,7 @@ const CaPool: FC<Props> = (props) => {
                 Cell: ({ value }: { value: string | number }) => {
                     if (isFunction(onView)) {
                         return (
-                            <a href='#' onClick={(e) => onView(value)}>
+                            <a href='#' onClick={(e) => onView(String(value))}>
                                 <span className='no-wrap-text' style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>
                                     {value}
                                 </span>

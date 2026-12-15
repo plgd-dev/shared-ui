@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
 <DocumentFragment>
@@ -993,7 +993,6 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
           <div
             class="expander emotion-6"
             data-test-id="resource-toggle-creator-0-action-expand"
-            style="transform: none;"
           >
             <svg
               fill="none"
@@ -1042,7 +1041,7 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
                     id="tooltip-group-name"
                   >
                     <input
-                      aria-describedby=":rh:"
+                      aria-describedby=":rm:"
                       class="emotion-14"
                       disabled=""
                       id="name"
@@ -1214,7 +1213,7 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
                                     id="react-select-7-input"
                                     role="combobox"
                                     spellcheck="false"
-                                    style="opacity: 1; width: 100%; grid-area: 1 / 2; min-width: 2px; border: 0px; margin: 0px; outline: 0; padding: 0px;"
+                                    style="color: inherit; background: 0px; opacity: 1; width: 100%; grid-area: 1 / 2; min-width: 2px; border: 0px; margin: 0px; outline: 0; padding: 0px;"
                                     tabindex="0"
                                     type="text"
                                     value=""
@@ -1294,7 +1293,6 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
           <div
             class="expander emotion-6"
             data-test-id="resource-toggle-creator-1-action-expand"
-            style="transform: none;"
           >
             <svg
               fill="none"
@@ -1343,7 +1341,7 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
                     id="tooltip-group-name"
                   >
                     <input
-                      aria-describedby=":rj:"
+                      aria-describedby=":ro:"
                       class="emotion-14"
                       disabled=""
                       id="name"
@@ -1516,7 +1514,7 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
                                     id="react-select-8-input"
                                     role="combobox"
                                     spellcheck="false"
-                                    style="opacity: 1; width: 100%; grid-area: 1 / 2; min-width: 2px; border: 0px; margin: 0px; outline: 0; padding: 0px;"
+                                    style="color: inherit; background: 0px; opacity: 1; width: 100%; grid-area: 1 / 2; min-width: 2px; border: 0px; margin: 0px; outline: 0; padding: 0px;"
                                     tabindex="0"
                                     type="text"
                                     value=""
@@ -1596,7 +1594,6 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
           <div
             class="expander emotion-6"
             data-test-id="resource-toggle-creator-2-action-expand"
-            style="transform: none;"
           >
             <svg
               fill="none"
@@ -1645,7 +1642,7 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
                     id="tooltip-group-name"
                   >
                     <input
-                      aria-describedby=":rl:"
+                      aria-describedby=":rq:"
                       class="emotion-14"
                       disabled=""
                       id="name"
@@ -1817,7 +1814,7 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
                                     id="react-select-9-input"
                                     role="combobox"
                                     spellcheck="false"
-                                    style="opacity: 1; width: 100%; grid-area: 1 / 2; min-width: 2px; border: 0px; margin: 0px; outline: 0; padding: 0px;"
+                                    style="color: inherit; background: 0px; opacity: 1; width: 100%; grid-area: 1 / 2; min-width: 2px; border: 0px; margin: 0px; outline: 0; padding: 0px;"
                                     tabindex="0"
                                     type="text"
                                     value=""
@@ -1897,7 +1894,6 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
           <div
             class="expander emotion-6"
             data-test-id="resource-toggle-creator-3-action-expand"
-            style="transform: none;"
           >
             <svg
               fill="none"
@@ -1946,7 +1942,7 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
                     id="tooltip-group-name"
                   >
                     <input
-                      aria-describedby=":rn:"
+                      aria-describedby=":rs:"
                       class="emotion-14"
                       disabled=""
                       id="name"
@@ -2118,7 +2114,7 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
                                     id="react-select-10-input"
                                     role="combobox"
                                     spellcheck="false"
-                                    style="opacity: 1; width: 100%; grid-area: 1 / 2; min-width: 2px; border: 0px; margin: 0px; outline: 0; padding: 0px;"
+                                    style="color: inherit; background: 0px; opacity: 1; width: 100%; grid-area: 1 / 2; min-width: 2px; border: 0px; margin: 0px; outline: 0; padding: 0px;"
                                     tabindex="0"
                                     type="text"
                                     value=""
@@ -2218,7 +2214,6 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
           <div
             class="expander emotion-6"
             data-test-id="resource-toggle-creator-4-action-expand"
-            style="transform: none;"
           >
             <svg
               fill="none"
@@ -2267,7 +2262,7 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
                     id="tooltip-group-name"
                   >
                     <input
-                      aria-describedby=":rp:"
+                      aria-describedby=":ru:"
                       class="emotion-14"
                       disabled=""
                       id="name"
@@ -2440,7 +2435,7 @@ exports[`<ResourceToggleCreator> render correctly - snapshot 1`] = `
                                     id="react-select-11-input"
                                     role="combobox"
                                     spellcheck="false"
-                                    style="opacity: 1; width: 100%; grid-area: 1 / 2; min-width: 2px; border: 0px; margin: 0px; outline: 0; padding: 0px;"
+                                    style="color: inherit; background: 0px; opacity: 1; width: 100%; grid-area: 1 / 2; min-width: 2px; border: 0px; margin: 0px; outline: 0; padding: 0px;"
                                     tabindex="0"
                                     type="text"
                                     value=""

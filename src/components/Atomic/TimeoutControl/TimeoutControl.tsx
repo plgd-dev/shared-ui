@@ -113,7 +113,7 @@ export const TimeoutControlCore: FC<Props> = (props) => {
         // @ts-ignore
         const newInputValue = finiteFloatValue?.match?.(onlyZerosRegex) ? 0 : finiteFloatValue
 
-        if (value === '' || containsOneOrNoDot || newInputValue >= 0) {
+        if (value === '' || containsOneOrNoDot || Number(newInputValue) >= 0) {
             setInputValue(newInputValue)
         }
 

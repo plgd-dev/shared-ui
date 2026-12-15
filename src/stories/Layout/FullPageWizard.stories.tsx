@@ -1,6 +1,6 @@
 import React from 'react'
 import FullPageWizard from '../../components/Templates/FullPageWizard'
-import { Meta, StoryObj } from '@storybook/react'
+import { Meta, StoryObj } from '@storybook/react-webpack5'
 
 export default {
     title: 'Layout/FullPageWizard',

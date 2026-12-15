@@ -1,6 +1,6 @@
 import React, { FC, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import isFunction from 'lodash/isFunction'
-import { motion } from 'framer-motion'
+import { motion } from 'motion/react'
 import classNames from 'classnames'
 
 import { defaultProps, Props, TabItemType } from './Tabs.types'

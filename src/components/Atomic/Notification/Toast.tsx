@@ -1,5 +1,4 @@
-import { toast as toastify } from 'react-toastify'
-import { TypeOptions } from 'react-toastify/dist/types'
+import { Id, toast as toastify, TypeOptions, UpdateOptions } from 'react-toastify'
 import classNames from 'classnames'
 import pick from 'lodash/pick'
 
@@ -56,6 +55,8 @@ const ToastComponent = (props: any) => {
         </div>
     )
 }
+
+const update = <T = unknown,>(id: Id, options: UpdateOptions<T> = {}) => toastify.update<T>(id, { containerId: DEFAULT_CONTAINER_ID, ...options })
 
 const toast = {
     toast: (message: MessageType, type: TypeOptions, settings?: ToastSettings) =>
@@ -124,10 +125,12 @@ const toast = {
             ...settings,
         } as ToastSettings),
     clearWaitingQueue: toastify.clearWaitingQueue,
-    dismiss: toastify.dismiss,
-    done: toastify.done,
+    // react-toastify does not export the type of the dismiss parameters, so declare it here.
+    dismiss: toastify.dismiss as (params?: Id | { id?: Id; containerId: Id }) => void,
+    // Toasts live in DEFAULT_CONTAINER_ID, so look them up there unless the caller names a container.
+    done: (id: Id) => update(id, { progress: 1 }),
     isActive: toastify.isActive,
-    update: toastify.update,
+    update,
 }
 
 export default toast

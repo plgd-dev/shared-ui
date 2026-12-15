@@ -2,7 +2,7 @@ import React from 'react'
 import Tag from '../components/Atomic/Tag'
 import TagGroup from '../components/Atomic/TagGroup'
 import { tagVariants } from '../components/Atomic/Tag/constants'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Example/Tag',

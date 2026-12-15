@@ -1,5 +1,5 @@
 import React, { FC } from 'react'
-import { motion } from 'framer-motion'
+import { motion } from 'motion/react'
 
 const MotionElement: FC<any> = (props) => {
     const noAnimations = process.env.REACT_APP_NO_ANIMATIONS === 'true' || process.env.REACT_APP_MOCK_API === 'true'

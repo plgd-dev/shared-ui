@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react'
 import { useTheme } from '@emotion/react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'motion/react'
 
 import Layout from '../../components/Layout'
 import LeftPanel from '../../components/Layout/LeftPanel'
@@ -69,7 +69,7 @@ const TemplateDashboard = (args) => {
 
     const tasksData = useMemo(
         () =>
-            Array.from(Array(5).keys()).map((item) => ({
+            Array.from({ length: 5 }, (_, item) => item).map((item) => ({
                 col1: 'Jan 17, 2023 8:50 AM',
                 col2: 'Update resource',
                 col3: '/light/1',

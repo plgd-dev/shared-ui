@@ -8,7 +8,7 @@ import image2 from './assets/feature-2.jpeg'
 import image3 from './assets/feature-3.jpeg'
 import { colors } from '../components/Atomic/_utils/colors'
 import image from './assets/testimonial-author-image.png'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Example/Swiper',

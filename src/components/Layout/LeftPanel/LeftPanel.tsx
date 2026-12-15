@@ -1,7 +1,7 @@
 import React, { cloneElement, FC, ReactElement, SyntheticEvent, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useFloating, shift, offset } from '@floating-ui/react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence } from 'motion/react'
 import isFunction from 'lodash/isFunction'
 
 import { Props, MenuItem, LeftPanelSubItemsType, LeftPanelItemType, SubMenuItem, defaultProps, MenuGroup } from './LeftPanel.types'
@@ -253,9 +253,11 @@ const LeftPanel: FC<Props> = (props) => {
         }
     }, [collapsed, menu, props.activeId])
 
+    const collapsePortalTarget = domReady && headerIconCollapsePortalTargetId ? document.getElementById(headerIconCollapsePortalTargetId) : null
+
     return (
         <div className={className} css={[styles.leftPanel, collapsed && styles.collapsed]} id={id}>
-            {domReady &&
+            {collapsePortalTarget &&
                 createPortal(
                     <a
                         css={styles.collapseToggle}
@@ -267,7 +269,7 @@ const LeftPanel: FC<Props> = (props) => {
                     >
                         <IconCollapse {...convertSize(24)} />
                     </a>,
-                    document.getElementById(headerIconCollapsePortalTargetId!) as Element
+                    collapsePortalTarget
                 )}
             {logo && <div css={[styles.logo, collapsed && styles.logoCollapsed]}>{logo}</div>}
             <div css={[styles.menu, collapsed && styles.menuCollapsed]}>

@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<BottomPanel> renders attribute and value when provided 1`] = `
 <DocumentFragment>
@@ -90,7 +90,7 @@ exports[`<BottomPanel> renders attribute and value when provided 1`] = `
 
 <div
     class="emotion-0"
-    style="opacity: 0; transform: translateY(150px) translateZ(0);"
+    style="opacity: 0.001; transform: translateY(150px);"
   >
     <div
       class="emotion-1"

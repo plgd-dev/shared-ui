@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`CaPoolModalContent component renders without crashing when data is empty 1`] = `
 <DocumentFragment>

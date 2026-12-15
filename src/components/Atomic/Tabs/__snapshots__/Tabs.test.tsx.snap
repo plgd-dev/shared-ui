@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<Tabs> render correctly - snapshot 1`] = `
 <DocumentFragment>
@@ -191,7 +191,7 @@ exports[`<Tabs> render correctly - snapshot 1`] = `
           Device information
         </button>
         <button
-          class=" emotion-3"
+          class="emotion-3"
         >
           Resources
         </button>
@@ -201,7 +201,7 @@ exports[`<Tabs> render correctly - snapshot 1`] = `
       >
         <div
           class="emotion-5"
-          style="transform: translateX(0%) translateZ(0);"
+          style="transform: none;"
         >
           <div
             aria-hidden="false"

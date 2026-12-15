@@ -1,5 +1,5 @@
 import { FC, useEffect, useRef, useState } from 'react'
-import { z, ZodTypeAny } from 'zod'
+import { z, ZodType } from 'zod'
 import isFunction from 'lodash/isFunction'
 
 import { PropertiesType, Property, Props } from './GeneratedResourceForm.types'
@@ -15,7 +15,7 @@ const GeneratedResourceForm: FC<Props> = (props) => {
     useEffect(() => {
         let isEditable = false
         const buildZodSchema: any = (properties: PropertiesType, parentHref = '', depth = 1) => {
-            const schemaObject: { [key: string]: ZodTypeAny } = {}
+            const schemaObject: { [key: string]: ZodType } = {}
 
             sortProperties(properties).forEach((property: Property & { href: string }) => {
                 const href = getHref(parentHref, property.href)
@@ -29,12 +29,12 @@ const GeneratedResourceForm: FC<Props> = (props) => {
                     case 'integer':
                     case 'number':
                         let number = z
-                            .number({ message: i18n.invalidNumber })
+                            .number({ error: i18n.invalidNumber })
                             .refine((val) => property.minimum !== undefined && val >= property.minimum, {
-                                message: i18n.minValue(property.title, property?.minimum || 0),
+                                error: i18n.minValue(property.title, property?.minimum || 0),
                             })
                             .refine((val) => property.maximum !== undefined && val <= property.maximum, {
-                                message: i18n.maxValue(property.title, property?.maximum || 0),
+                                error: i18n.maxValue(property.title, property?.maximum || 0),
                             })
 
                         schemaObject[href] = number

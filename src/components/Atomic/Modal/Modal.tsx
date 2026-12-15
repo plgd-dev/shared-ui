@@ -1,5 +1,5 @@
 import React, { FC, memo, useCallback, useEffect } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion, Variants } from 'motion/react'
 import { createPortal } from 'react-dom'
 import isFunction from 'lodash/isFunction'
 import classNames from 'classnames'
@@ -11,7 +11,7 @@ import { convertSize, IconCloseCircle } from '../Icon'
 import Button from '../Button'
 import Backdrop from './Backdrop'
 
-const dropIn = {
+const dropIn: Variants = {
     hidden: {
         opacity: 0,
     },

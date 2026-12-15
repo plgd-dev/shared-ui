@@ -1,4 +1,4 @@
-import { ToastOptions } from 'react-toastify/dist/types'
+import { ToastOptions } from 'react-toastify'
 import { toastTypes, toastVariants } from './constants'
 
 export type ToastTypesType = (typeof toastTypes)[keyof typeof toastTypes]

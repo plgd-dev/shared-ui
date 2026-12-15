@@ -12,7 +12,7 @@ export type ActionButtonItemType = {
     id?: string
     label: string
     loading?: boolean
-    onClick?: () => void
+    onClick?: (e?: SyntheticEvent<any>) => void
 }
 
 export type Props = {
@@ -26,7 +26,7 @@ export type Props = {
     menuProps?: {
         placement?: Placement
     }
-    onToggle?: (isOpen: boolean, event: SyntheticEvent<any>) => void
+    onToggle?: (isOpen: boolean, event?: SyntheticEvent<any>) => void
     portalTarget?: ReactNode | Element | null
     type?: ActionButtonTypeType
     disabled?: boolean

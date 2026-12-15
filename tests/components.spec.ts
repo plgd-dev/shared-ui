@@ -94,13 +94,11 @@ const components = [
 ]
 
 const testMethod = async (page: Page, group: string, name: string, view: string) => {
-    await page.goto(`http://localhost:6006/?path=/story/${group}-${name.toLowerCase()}--${view}`)
+    // `full=1` opens the story in Storybook's fullscreen mode (the manager UI no longer
+    // exposes the fullscreen item in a "Shortcuts" menu since Storybook 9)
+    await page.goto(`http://localhost:6006/?path=/story/${group}-${name.toLowerCase()}--${view}&full=1`)
 
     await page.waitForSelector('#preview-loader', { state: 'detached', timeout: 90000 })
-
-    // use fullscreen mode for storybook
-    await page.click("button[aria-label='Shortcuts']")
-    await page.click('a#list-item-F')
 
     // close Storybook notification on bottom left side
     const button = await page.$('a[href="/?path=/settings/whats-new"] button')
@@ -110,6 +108,24 @@ const testMethod = async (page: Page, group: string, name: string, view: string)
 
     // secure interval for animations
     await page.waitForTimeout(5000)
+
+    // Swipers autoplay: stop them on their first slide, so the screenshot does not depend on timing.
+    const preview = page.frames().find((frame) => frame.url().includes('iframe.html'))
+    await preview?.evaluate(() => {
+        document.querySelectorAll('.swiper').forEach((element) => {
+            const swiper = (element as HTMLElement & { swiper?: any }).swiper
+            if (!swiper) {
+                return
+            }
+            swiper.autoplay?.stop()
+            if (swiper.params?.loop) {
+                swiper.slideToLoop(0, 0)
+            } else {
+                swiper.slideTo(0, 0)
+            }
+        })
+    })
+    await page.waitForTimeout(500)
     await page.locator('#storybook-preview-iframe').focus()
 
     await expect(page).toHaveScreenshot({ fullPage: true, omitBackground: true })

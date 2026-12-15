@@ -1,4 +1,8 @@
-module.exports = function({ config }: any) {
+import { createRequire } from 'node:module'
+
+const require = createRequire(import.meta.url)
+
+export default function ({ config }: any) {
     config.module.rules.push({
         test: /\.(ts|tsx)$/,
         loader: require.resolve("babel-loader"),

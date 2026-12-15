@@ -17,7 +17,7 @@ import {
     UseFloatingReturn,
     Placement,
 } from '@floating-ui/react-dom-interactions'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence } from 'motion/react'
 import ConditionalWrapper from '../ConditionalWrapper'
 
 interface TooltipState extends UseFloatingReturn, ReturnType<typeof useInteractions> {
@@ -85,7 +85,7 @@ export const TooltipAnchor = forwardRef(function TooltipAnchor(
     { children, state, asChild = false, ...props }: { children: JSX.Element | string; asChild?: boolean; state: TooltipState },
     propRef
 ) {
-    const ref = useMemo(() => mergeRefs([state.reference, propRef, (children as any).ref]), [state.reference, propRef, children])
+    const ref = useMemo(() => mergeRefs([state.reference, propRef, (children as any).ref]) as React.Ref<HTMLDivElement>, [state.reference, propRef, children])
 
     // `asChild` allows the user to pass any element as the anchor
     if (asChild && typeof children !== 'string') {
@@ -108,7 +108,7 @@ export const TooltipContent = forwardRef(function TooltipContent(
 ) {
     const { delay } = useDelayGroupContext()
 
-    const ref = useMemo(() => mergeRefs([state.floating, propRef]), [state.floating, propRef])
+    const ref = useMemo(() => mergeRefs([state.floating, propRef]) as React.Ref<HTMLDivElement>, [state.floating, propRef])
 
     const arrowElement = { current: document.getElementById(`${state.id}-arrow`) }
 

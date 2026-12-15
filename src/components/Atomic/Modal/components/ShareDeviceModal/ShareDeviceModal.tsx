@@ -6,7 +6,7 @@ import FormGroup from '../../../FormGroup'
 import FormLabel from '../../../FormLabel'
 import FormInput from '../../../FormInput'
 import Button from '../../../Button'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'motion/react'
 import { useForm, SubmitHandler } from 'react-hook-form'
 
 const SharedItem = (sharedItem: AlreadySharedItemType & { onRemoveShared: (id: string) => void }) => (

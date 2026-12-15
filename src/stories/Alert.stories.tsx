@@ -1,6 +1,6 @@
 import React from 'react'
 import Alert, { severities } from '../components/Atomic/Alert'
-import { StoryFn } from '@storybook/react'
+import { StoryFn } from '@storybook/react-webpack5'
 
 export default {
     title: 'Example/Alert',

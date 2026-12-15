@@ -1,5 +1,5 @@
 import React, { FC, Suspense, useCallback } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence } from 'motion/react'
 import isFunction from 'lodash/isFunction'
 
 import { Props } from './ContentSwitch.types'
