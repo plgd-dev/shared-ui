@@ -187,6 +187,7 @@
       "@formatjs/intl": {
         "typescript": "$typescript"
       }
-    }
+    },
+    "test-exclude": "^8.0.0"
   }
 }
