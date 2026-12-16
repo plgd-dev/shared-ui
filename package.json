@@ -31,11 +31,11 @@
     "test:storybook:report": "npx playwright show-report"
   },
   "dependencies": {
-    "@babel/core": "^7.29.19",
-    "@babel/plugin-transform-react-jsx": "^7.29.17",
-    "@babel/preset-env": "^7.29.17",
-    "@babel/preset-react": "^7.29.17",
-    "@babel/preset-typescript": "^7.29.17",
+    "@babel/core": "^8.0.0",
+    "@babel/plugin-transform-react-jsx": "^8.0.0",
+    "@babel/preset-env": "^8.0.0",
+    "@babel/preset-react": "^8.0.0",
+    "@babel/preset-typescript": "^8.0.0",
     "@emotion/babel-plugin": "^11.13.5",
     "@emotion/babel-preset-css-prop": "^11.12.0",
     "@emotion/cache": "^11.14.0",
@@ -117,11 +117,11 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@babel/cli": "^7.29.17",
+    "@babel/cli": "^8.0.0",
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
-    "@babel/plugin-transform-class-static-block": "^7.29.17",
-    "@babel/plugin-transform-runtime": "^7.29.18",
-    "@babel/runtime": "^7.29.19",
+    "@babel/plugin-transform-class-static-block": "^8.0.0",
+    "@babel/plugin-transform-runtime": "^8.0.0",
+    "@babel/runtime": "^8.0.0",
     "@chromatic-com/storybook": "^5.6.1",
     "@emotion/jest": "^11.14.2",
     "@playwright/test": "^1.66.0",
